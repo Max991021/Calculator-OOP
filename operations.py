@@ -14,3 +14,22 @@ class Calculations:
         add = self.num1 + self.num2
         
         return add
+    
+    def subtraction(self, subtract):
+        self.subtract = subtract
+        subtract = self.num1 - self.num2
+        
+        return subtract
+    
+    def multiplication(self, multiply):
+        self.multiply = multiply
+        multiply = self.num1 * self.num2
+        
+        return multiply
+    
+    def division(self, divide):
+        self.divide = divide
+        divide = self.num1 / self.num2
+        
+        return divide
+    
