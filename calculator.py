@@ -18,13 +18,13 @@ class Calculate:
         calc.operand = operant
         
         if '+' == operant or 'add' in operant.lower():
-            calc.addition()
+            calc.addition(num1,num2)
         elif '-' == operant or 'subtract' in operant.lower():
-            calc.subtraction()
+            calc.subtraction(num1,num2)
         elif '/' == operant or 'divide' in operant.lower():
-            calc.division()
+            calc.division(num1,num2)
         elif '*' == operant or 'multiply' in operant.lower():
-            calc.multiplication()
+            calc.multiplication(num1,num2)
             
             
 print(Calculate.calculate())

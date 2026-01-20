@@ -7,27 +7,27 @@ class Operations:
     
    
     
-    def addition(self):
+    def addition(self, num1,num2):
         
-        self.add = self.num1 + self.num2
+        self.answer = int(num1) + int(num2)
         
-        return self.add
+        return self.answer
     
-    def subtraction(self):
+    def subtraction(self, num1,num2):
 
-        self.subtract = self.num1 - self.num2
-        return self.subtract
+        self.answer = int(num1) - int(num2)
+        return self.answer
     
-    def multiplication(self):
-        self.multiply = self.num1 * self.num2
+    def multiplication(self, num1,num2):
+        self.answer = int(num1) * int(num2)
         
-        return self.multiply
+        return self.answer
     
-    def division(self):
-        self.divide = self.num1 / self.num2
+    def division(self, num1,num2):
+        self.answer = int(num1) / int(num2)
         
-        return self.divide
+        return self.answer
     
     @property
     def calculatioDeisplay(self):
-        return f"The {self.operand} of number {self.num1} and num2 {self.num2} is {self.add}"
+        return f"The {self.operand} of number {self.num1} and num2 {self.num2} is {self.answer}"
