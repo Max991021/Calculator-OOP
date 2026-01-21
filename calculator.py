@@ -20,16 +20,22 @@ class Calculate:
    #conditions based on what needs to be calculated   
         if '+' == operant or 'add' in operant.lower():
             calc.addition(num1,num2)
+            print(calc.calculatioDeisplay)
         elif '-' == operant or 'subtract' in operant.lower():
             calc.subtraction(num1,num2)
+            print(calc.calculatioDeisplay)
         elif '/' == operant or 'divide' in operant.lower():
             calc.division(num1,num2)
+            print(calc.calculatioDeisplay)
         elif '*' == operant or 'multiply' in operant.lower():
             calc.multiplication(num1,num2)
+            print(calc.calculatioDeisplay)
+        elif operant.lower().startswith('cos') or operant.lower().startswith('sin') or operant.lower().startswith('tan'):
+            calc.angles(int(num1),int(num2),operant)
             
 #run the methods and classes for the OOP
 print(Calculate.calculate())
-print(calc.calculatioDeisplay)
+
     
     
 

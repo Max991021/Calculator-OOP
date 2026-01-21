@@ -17,5 +17,7 @@ class testCalculator(unittest.TestCase):
     def testDivision(self):
         self.assertEqual(Operations.division(self,6,3),2)
     
+    def testAngles(self):
+        self.assertEqual(Operations.angles(self,10,90,'sin'),10)
 if __name__ == "__main__":
     unittest.main()
